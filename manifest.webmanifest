@@ -1,0 +1,9 @@
+{
+  "name": "NC PLUS",
+  "short_name": "NC PLUS",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0c1422",
+  "theme_color": "#101827",
+  "icons": []
+}
